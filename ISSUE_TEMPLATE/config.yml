@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security disclosure
+    url: mailto:security@opensatchel.dev
+    about: Do NOT open a public issue for security vulnerabilities. Email security@opensatchel.dev directly. See SECURITY.md for the full disclosure policy.
+  - name: Licensing or commercial questions
+    url: mailto:licensing@opensatchel.dev
+    about: For pricing, contracts, OEM/SDK terms, or any commercial-license questions.
+  - name: Support
+    url: mailto:support@opensatchel.dev
+    about: For installation help, account questions, or anything that isn't a bug or feature request.
